@@ -1,0 +1,9 @@
+Check,Dimension,Raw,Cleaned
+Rows (modules),-,10885.0,8735.0
+Defective modules (%),Class balance,19.3,22.0
+Rows with missing values,Completeness,5.0,898.0
+Exact duplicate rows (extra copies),Uniqueness,1973.0,0.0
+Rows in groups with conflicting labels,Accuracy (label noise),889.0,0.0
+Rows with fractional counts (junk),Validity,1.0,0.0
+Code present but zero operators/operands,Completeness (disguised missing),1333.0,0.0
+n != total_Op + total_Opnd,Consistency,141.0,140.0

@@ -1,0 +1,6 @@
+Step,Rows left,Defective %
+Start,10885,19.3
+Drop junk rows (fractional counts),10884,19.3
+Drop exact duplicates,8911,22.5
+Drop rows with conflicting labels,8735,22.0
+Zero Halstead -> missing (894 rows),8735,22.0
