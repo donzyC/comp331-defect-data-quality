@@ -1,0 +1,11 @@
+Model,Training data,Training rows,Accuracy,Precision,Recall,F1
+KNN,0. No cleaning,8866,0.765 ± 0.007,0.44 ± 0.028,0.253 ± 0.017,0.321 ± 0.019
+KNN,1. + Drop junk rows,8864,0.765 ± 0.008,0.44 ± 0.029,0.253 ± 0.017,0.321 ± 0.02
+KNN,2. + Drop exact duplicates,7163,0.768 ± 0.008,0.452 ± 0.034,0.25 ± 0.016,0.321 ± 0.021
+KNN,3. + Drop conflicting labels,6987,0.77 ± 0.008,0.457 ± 0.033,0.248 ± 0.016,0.322 ± 0.021
+KNN,4. + Mark fake zeros as missing,6987,0.772 ± 0.008,0.465 ± 0.031,0.254 ± 0.015,0.329 ± 0.019
+Logistic Regression,0. No cleaning,8866,0.665 ± 0.012,0.355 ± 0.012,0.641 ± 0.023,0.457 ± 0.013
+Logistic Regression,1. + Drop junk rows,8864,0.663 ± 0.011,0.354 ± 0.011,0.644 ± 0.023,0.457 ± 0.013
+Logistic Regression,2. + Drop exact duplicates,7163,0.721 ± 0.008,0.4 ± 0.013,0.538 ± 0.027,0.459 ± 0.016
+Logistic Regression,3. + Drop conflicting labels,6987,0.714 ± 0.009,0.394 ± 0.012,0.558 ± 0.02,0.462 ± 0.013
+Logistic Regression,4. + Mark fake zeros as missing,6987,0.707 ± 0.009,0.386 ± 0.011,0.562 ± 0.02,0.457 ± 0.011

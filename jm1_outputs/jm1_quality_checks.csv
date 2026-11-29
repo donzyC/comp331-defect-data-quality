@@ -1,0 +1,10 @@
+Check,Dimension,Rule from the notes,Before,After
+Rows (modules),-,-,10885.0,8734.0
+Defective modules (%),Class balance,-,19.3,22.0
+Rows with missing values,Completeness,Missing values (Wk 2),5.0,898.0
+Extra copies of identical rows,Uniqueness,Duplicate records (Wk 1),1973.0,0.0
+Rows with conflicting labels,Accuracy,Conflicting records (Wk 1),889.0,0.0
+Counts that are not whole numbers,Validity,Range test (Wk 3),1.0,0.0
+b is not v/3000,Consistency,Derived-field check (Wk 2),2.0,0.0
+Code but zero operators/operands,Completeness,If-then test (Wk 3),1333.0,0.0
+n is not total_Op + total_Opnd,Consistency,Zero-control test (Wk 3),141.0,139.0

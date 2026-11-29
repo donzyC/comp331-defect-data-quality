@@ -1,0 +1,6 @@
+Step,Rows left,Defective %
+Start,10885,19.3
+Drop junk rows,10883,19.3
+Drop exact duplicates,8910,22.5
+Drop conflicting labels,8734,22.0
+Mark fake zeros as missing (894 rows),8734,22.0
