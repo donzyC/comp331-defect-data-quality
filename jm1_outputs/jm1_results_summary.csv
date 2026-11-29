@@ -1,9 +1,0 @@
-Experiment,Condition,Model,Accuracy,Precision,Recall,F1,ROC-AUC
-1 Naive,Raw split,Logistic Regression,0.706 ± 0.007,0.342 ± 0.012,0.567 ± 0.027,0.427 ± 0.017,0.709 ± 0.012
-1 Naive,Clean split,Logistic Regression,0.718 ± 0.005,0.401 ± 0.009,0.573 ± 0.017,0.472 ± 0.012,0.721 ± 0.011
-1 Naive,Raw split,Random Forest,0.813 ± 0.003,0.543 ± 0.023,0.227 ± 0.009,0.32 ± 0.009,0.742 ± 0.008
-1 Naive,Clean split,Random Forest,0.794 ± 0.006,0.601 ± 0.045,0.191 ± 0.023,0.29 ± 0.029,0.722 ± 0.01
-2 Fair,Trained on raw,Logistic Regression,0.672 ± 0.01,0.364 ± 0.008,0.659 ± 0.022,0.469 ± 0.009,0.719 ± 0.011
-2 Fair,Trained on raw,Random Forest,0.794 ± 0.007,0.631 ± 0.053,0.15 ± 0.029,0.242 ± 0.041,0.722 ± 0.013
-2 Fair,Trained on clean,Logistic Regression,0.718 ± 0.005,0.401 ± 0.009,0.573 ± 0.017,0.472 ± 0.012,0.721 ± 0.011
-2 Fair,Trained on clean,Random Forest,0.794 ± 0.006,0.601 ± 0.045,0.191 ± 0.023,0.29 ± 0.029,0.722 ± 0.01
