@@ -1,0 +1,3 @@
+Model,F1 no cleaning,F1 all cleaning,Average change,SD of change,Seeds where cleaning helped
+Logistic Regression,0.466 ± 0.033,0.488 ± 0.037,0.022,0.025,7 of 10
+KNN,0.334 ± 0.075,0.326 ± 0.089,-0.007,0.036,4 of 10
